@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://LOGIN.github.io/laptop-repair-nsk/sitemap.xml
