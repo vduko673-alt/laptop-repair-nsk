@@ -1,6 +1,6 @@
 // Replace with your own IDs.
 const GA_ID = "G-8E8BBBDWQH";
-const YM_ID = 0;
+const YM_ID = 114869149;
 if (GA_ID !== "G-XXXXXXXXXX") {
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ window.dataLayer.push(arguments); };
